@@ -16,6 +16,8 @@ export type ModuleMeta = {
   fields: string[]
   statuses: string[]
   actions: string[]
+  /** 登记表单的必填字段；留空时沿用前三个字段。 */
+  requiredFields?: string[]
   actionTargets: Record<string, string>
   hold?: { action: string; source: string; match_field: string; source_status: string; message: string } | null
   metrics: string[]

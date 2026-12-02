@@ -251,3 +251,10 @@ h2 {
     max-height: 90dvh;
   }
 }
+/* 保留款对账面板 */
+.settlement { margin-top: 18px; border: 1px solid var(--border); border-radius: 10px; background: #fff; padding: 16px; }
+.settlement-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.settlement-head h3 { margin: 0; font-size: 17px; }
+.settlement h4 { margin: 16px 0 8px; font-size: 14px; color: #344e40; }
+.change-list { margin: 8px 0; padding-left: 18px; font-size: 13px; color: #8a5a13; }
+.change-list li { margin: 2px 0; }
